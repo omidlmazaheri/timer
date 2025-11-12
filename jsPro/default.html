@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input,
+        button {
+            display: block;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <input type="text" id="username" placeholder="please enter user-name">
+        <input type="password" id="password" placeholder="password">
+        <button onclick="login()">Login</button>
+        <script>
+            let uname = document.querySelector("#username");
+            let psw = document.querySelector("#password");
+            function login() {
+                if (uname.value.toUpperCase() === "admin".toUpperCase() && psw.value === "123456") {
+                  
+                        alert("you are welcome!");
+                   
+                } else {
+                    alert("try again");
+
+                }
+            }
+        </script>
+    </main>
+</body>
+
+</html>

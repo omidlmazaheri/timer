@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ثبت نام</title>
+    <link rel="stylesheet" href="node_modules/vazirmatn/misc/Farsi-Digits/Vazirmatn-FD-font-face.css">
+    <link rel="stylesheet" href="node_modules\bootstrap\dist\css\bootstrap.rtl.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: vazirmatn fd, tahoma;
+        }
+
+        main {
+            width: 30%;
+            margin: 0 auto;
+        }
+
+        input {
+            display: block;
+            width: 100%;
+        }
+
+        button {
+            display: block;
+            width: 150px;
+            margin: 15px auto;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <label for="fullname">نام</label>
+        <input type="text" name="fullname" id="fullname" placeholder="لطفا نام خود را وارد کنید" required>
+        <label for="age">لطفا سن خود را وارد کنید</label>
+        <input type="number" name="age" id="age" required>
+        <button id="register" onclick="vote()">ثبت</button>
+    </main>
+
+    <script>
+        let fullname = document.querySelector("#fullname");
+        let age = document.querySelector("#age");
+        function vote() {
+            if (age.value >= 18) {
+                alert("می توانید رای دهید");
+            } else {
+                alert("نمی توانید رای دهید");
+            }
+
+        }
+    </script>
+
+</body>
+
+</html>
